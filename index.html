@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f8f8f5">
+    <meta name="description" content="RoamLog - Your personal travel journal.">
+    <title>RoamLog</title>
+
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="app">
+
+        <header class="app-header">
+            <div>
+                <p class="eyebrow">YOUR PERSONAL TRAVEL JOURNAL</p>
+                <h1>RoamLog<span>.</span></h1>
+            </div>
+
+            <button class="profile-button" aria-label="Profile">
+                R
+            </button>
+        </header>
+
+        
+<main>
+
+    <!-- HOME SCREEN -->
+    <section id="home-screen" class="screen active-screen">
+
+        <section class="welcome-section">
+            <p class="welcome-date">YOUR JOURNEY, YOUR STORIES</p>
+            <h2>Every journey<br>has a story.</h2>
+            <p class="welcome-description">
+                Keep your favourite travel memories in one place.
+            </p>
+
+            <button class="primary-button" type="button" id="home-add-button">
+                + Add a memory
+            </button>
+        </section>
+
+        <section class="memories-section">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">YOUR COLLECTION</p>
+                    <h2>Recent memories</h2>
+                </div>
+
+                <button class="text-button" type="button" id="see-all-button">
+                    See all
+                </button>
+            </div>
+
+            <div class="empty-state">
+                <div class="empty-icon">✈</div>
+                <h3>Your story starts here</h3>
+                <p>
+                    You haven't added any memories yet.
+                    Save your first adventure!
+                </p>
+            </div>
+        </section>
+
+    </section>
+
+    <!-- MEMORIES SCREEN -->
+    <section id="memories-screen" class="screen" hidden>
+        <p class="eyebrow">YOUR COLLECTION</p>
+        <h2>My memories</h2>
+
+        <div class="empty-state">
+            <div class="empty-icon">▤</div>
+            <h3>No memories yet</h3>
+            <p>Your travel memories will appear here.</p>
+        </div>
+    </section>
+
+    <!-- ADD MEMORY SCREEN -->
+    <section id="add-screen" class="screen" hidden>
+        <p class="eyebrow">SAVE A MOMENT</p>
+        <h2>Add a memory</h2>
+        <p class="welcome-description">
+            Capture a moment from your journey.
+        </p>
+
+        <form id="memory-form">
+            <label for="memory-title">Title</label>
+            <input
+                type="text"
+                id="memory-title"
+                placeholder="e.g. Weekend in Paris"
+                required
+            >
+
+            <label for="memory-description">Description</label>
+            <textarea
+                id="memory-description"
+                placeholder="Tell your story..."
+                rows="4"
+                required
+            ></textarea>
+
+            <label for="memory-date">Date</label>
+            <input type="date" id="memory-date" required>
+
+            <button class="primary-button" type="submit">
+                Save memory
+            </button>
+        </form>
+    </section>
+
+    <!-- SAVED SCREEN -->
+    <section id="saved-screen" class="screen" hidden>
+        <p class="eyebrow">YOUR FAVOURITES</p>
+        <h2>Saved memories</h2>
+
+        <div class="empty-state">
+            <div class="empty-icon">♡</div>
+            <h3>Nothing saved yet</h3>
+            <p>Your favourite memories will appear here.</p>
+        </div>
+    </section>
+
+    <!-- PROFILE SCREEN -->
+    <section id="profile-screen" class="screen" hidden>
+        <p class="eyebrow">ABOUT YOU</p>
+        <h2>Your profile</h2>
+
+        <div class="empty-state">
+            <div class="empty-icon">○</div>
+            <h3>Welcome to RoamLog</h3>
+            <p>Your personal space for collecting travel memories.</p>
+        </div>
+    </section>
+
+</main>
+
+
+        
+<nav class="bottom-nav" aria-label="Main navigation">
+
+    <a href="#" class="nav-item active" data-screen="home" aria-current="page">
+        <span class="nav-icon">⌂</span>
+        <span>Home</span>
+    </a>
+
+    <a href="#" class="nav-item" data-screen="memories">
+        <span class="nav-icon">▤</span>
+        <span>Memories</span>
+    </a>
+
+    <a href="#" class="nav-item add-nav-item" data-screen="add" aria-label="Add memory">
+        <span class="add-icon">+</span>
+    </a>
+
+    <a href="#" class="nav-item" data-screen="saved">
+        <span class="nav-icon">♡</span>
+        <span>Saved</span>
+    </a>
+
+    <a href="#" class="nav-item" data-screen="profile">
+        <span class="nav-icon">○</span>
+        <span>Profile</span>
+    </a>
+
+</nav>
+
+
+    </div>
+    <script src="js/app.js"></script>
+</body>
+</html>
